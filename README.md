@@ -44,8 +44,22 @@ GitHub: https://github.com/mdnaimhosain
 **Build • Innovate • Grow**
 
 
-<h2>💌 FOLLOW ME ON SOCIALS:</h2>
+<!-- <h2>💌 FOLLOW ME ON SOCIALS:</h2> -->
 
+
+## 💌 FOLLOW ME ON SOCIALS
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/md-naim-hosain/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
+  </a>
+  <a href="https://mdnaimhosain.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" height="45" />
+  </a>
+  <a href="mailto:mnnayem695@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="45" />
+  </a>
+</p>
 
 
 <h2>🛠️ TECHNOLOGY STACK</h2>
@@ -63,6 +77,11 @@ GitHub: https://github.com/mdnaimhosain
 ### ⚙️ Backend & Runtime
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres" />
 </p>
 
 ### ☁️ Deployment & DevOps
