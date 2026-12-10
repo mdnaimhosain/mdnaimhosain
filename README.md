@@ -90,3 +90,31 @@ GitHub: https://github.com/mdnaimhosain
 </p>
 
 
+## 📊 GITHUB STATISTICS & ANALYSIS
+
+### 🔗 GitHub Contributions
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=mdnaimhosain&theme=github-compact&hide_border=true)
+
+### 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mdnaimhosain&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdnaimhosain&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+### 🔥 Repository Stats & Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdnaimhosain&theme=tokyonight&hide_border=true" width="100%" />
+</p>
+
+
+## 💬 RANDOM DEV QUOTE
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+
+
