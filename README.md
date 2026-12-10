@@ -99,13 +99,13 @@ GitHub: https://github.com/mdnaimhosain
   <img src="https://ghchart.rshah.org/00D9FF/mdnaimhosain" alt="Md Naim Hosain's GitHub Contributions" width="100%" />
 </p>
 
-
 ### 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdnaimhosain&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdnaimhosain&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdnaimhosain&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdnaimhosain&theme=tokyonight" width="49%" />
 </p>
+
 
 ### 🔥 Repository Stats & Streak
 
