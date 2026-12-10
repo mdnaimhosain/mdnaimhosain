@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./github-banner.png" width="100%" />
+  <img src="./github-banner.png.png" width="100%" alt="Md Naim Hosain" />
 </div>
 
 # 👋 Hi, I'm Md Naim Hosain
