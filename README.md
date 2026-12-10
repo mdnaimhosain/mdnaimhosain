@@ -92,9 +92,13 @@ GitHub: https://github.com/mdnaimhosain
 
 ## 📊 GITHUB STATISTICS & ANALYSIS
 
-### 🔗 GitHub Contributions
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=mdnaimhosain&theme=github-compact&hide_border=true)
+<h3>🔗 GitHub Contributions</h3>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/00D9FF/mdnaimhosain" alt="Md Naim Hosain's GitHub Contributions" width="100%" />
+</p>
+
 
 ### 📈 GitHub Statistics
 
