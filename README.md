@@ -5,7 +5,9 @@
 
 # 👋 Hi, I'm Md Naim Hosain
 
-### 💻 Full Stack Developer
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=FULL+STACK+DEVELOPER&repeat=true" />
+</h2>
 
 Welcome to my GitHub Profile!
 
