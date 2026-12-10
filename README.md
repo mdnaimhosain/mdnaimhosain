@@ -21,11 +21,6 @@ Welcome to my GitHub Profile!
 
 I build modern, responsive and user-friendly web applications.
 
-## 🏆 GITHUB ACHIEVEMENTS
-
-<p align="center">
-  <img src="https://gitshine.com/trophy?username=mdnaimhosain&theme=tokyonight&no-frame=true&column=4" width="100%" />
-</p>
 
 ## 🚀 Technologies
 
