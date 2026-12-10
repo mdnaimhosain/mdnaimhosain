@@ -47,24 +47,27 @@ GitHub: https://github.com/mdnaimhosain
 <h2>💌 FOLLOW ME ON SOCIALS:</h2>
 
 
-<h2>🛠️ TECHNOLOGY STACK:</h2>
 
-### Languages & Tools
+<h2>🛠️ TECHNOLOGY STACK</h2>
 
+### 💻 Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,prisma,python,docker,aws,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts" />
 </p>
 
-
+### ⚛️ Frameworks & Libraries
 <p align="left">
-  <a href="https://www.linkedin.com/in/md-naim-hosain/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://mdnaimhosain.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="mailto:mnnayem695@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=tailwind,react,nextjs" />
 </p>
+
+### ⚙️ Backend & Runtime
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### ☁️ Deployment & DevOps
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker" />
+</p>
+
 
