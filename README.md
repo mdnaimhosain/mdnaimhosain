@@ -21,14 +21,10 @@ Welcome to my GitHub Profile!
 
 I build modern, responsive and user-friendly web applications.
 
-## 👨‍💻 ABOUT ME
-
-তোমার About Me Content এখানে থাকবে...
-
 ## 🏆 GITHUB ACHIEVEMENTS
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mdnaimhosain&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=4" width="100%" />
+  <img src="https://gitshine.com/trophy?username=mdnaimhosain&theme=tokyonight&no-frame=true&column=4" width="100%" />
 </p>
 
 ## 🚀 Technologies
