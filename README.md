@@ -42,3 +42,29 @@ Email: mnnayem695@gmail.com
 GitHub: https://github.com/mdnaimhosain
 
 **Build • Innovate • Grow**
+
+
+<h2>💌 FOLLOW ME ON SOCIALS:</h2>
+
+
+<h2>🛠️ TECHNOLOGY STACK:</h2>
+
+### Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,prisma,python,docker,aws,git,github,vscode" />
+</p>
+
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/md-naim-hosain/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://mdnaimhosain.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="mailto:mnnayem695@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
